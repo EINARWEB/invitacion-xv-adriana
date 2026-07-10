@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Detalles de mis XV</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Georgia', serif;
+}
+
+
+body{
+
+    min-height:100dvh;
+
+    background:linear-gradient(135deg,#e0f7ff,#90caf9);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    padding:20px 15px;
+
+}
+
+
+/* Decoraciones flotantes */
+
+.decoracion{
+
+    position:absolute;
+
+    font-size:40px;
+
+    animation:flotar 5s infinite ease-in-out;
+
+}
+
+
+.d1{
+
+    top:10%;
+    left:8%;
+
+}
+
+
+.d2{
+
+    bottom:12%;
+    right:8%;
+
+}
+
+
+@keyframes flotar{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-20px);
+
+    }
+
+}
+
+
+
+/* Tarjeta principal */
+
+.invitacion{
+
+    width:100%;
+
+    max-width:400px;
+
+    background:white;
+
+    padding:35px 25px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 35px rgba(0,120,200,0.25);
+
+    animation:entrada 1s ease;
+
+    margin:20px 0;
+
+}
+
+
+
+@keyframes entrada{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* Títulos */
+
+h1{
+
+    color:#0288d1;
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+}
+
+
+.subtitulo{
+
+    color:#777;
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* Información */
+
+.info{
+
+    background:#e1f5fe;
+
+    border:1px solid #81d4fa;
+
+    padding:15px;
+
+    margin:15px 0;
+
+    border-radius:18px;
+
+}
+
+
+.info h3{
+
+    color:#0277bd;
+
+    margin-bottom:8px;
+
+}
+
+
+.info p{
+
+    color:#555;
+
+    font-size:17px;
+
+}
+
+
+
+/* Botón ubicación */
+
+.btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:14px 25px;
+
+    border-radius:30px;
+
+    background:#0288d1;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+    background:#01579b;
+
+}
+
+
+
+/* Botón volver */
+
+.volver{
+
+    display:block;
+
+    margin-top:18px;
+
+    color:#0288d1;
+
+    text-decoration:none;
+
+}
+
+/* Título con icono */
+
+.titulo-info{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.titulo-info img{
+
+    width:20px;
+
+    height:20px;
+
+    object-fit:contain;
+
+}
+@media (max-height:700px){
+
+    body{
+
+        align-items:flex-start;
+
+    }
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- Decoraciones -->
+
+
+
+
+<div class="invitacion">
+
+
+<h1>
+ Mis XV Años 
+</h1>
+
+
+<p class="subtitulo">
+Detalles de mi celebración
+</p>
+
+
+
+<div class="info">
+
+    <h3 class="titulo-info">
+
+        <img src="img/calendario.png" alt="Calendario">
+
+        <span>Fecha</span>
+
+    </h3>
+
+    <p>
+        sábado, 1 de agosto
+    </p>
+
+</div>
+
+
+
+<div class="info">
+
+    <h3 class="titulo-info">
+
+        <img src="img/reloj.png" alt="Reloj">
+
+        <span>Hora</span>
+
+    </h3>
+
+    <p>
+        9:00 PM
+    </p>
+
+</div>
+
+
+
+<div class="info">
+
+    <h3 class="titulo-info">
+
+        <img src="img/ubicacion.png" alt="Ubicación">
+
+        <span>Lugar</span>
+
+    </h3>
+
+    <p>
+        Cerca del colegio Carlos Noriega Jiménez.<br>
+        Al costado de la cancha de tierra.
+    </p>
+
+</div>
+
+
+
+
+<a class="btn" href="https://maps.app.goo.gl/hLD85w3RDr5kL9Lm9" target="_blank">
+
+Ver en Google Maps
+
+</a>
+
+<br>
+
+<a class="btn" href="pagina4.html">
+
+Continuar
+
+</a>
+
+
+</div>
+
+<script src="musica.js"></script>
+</body>
+</html>

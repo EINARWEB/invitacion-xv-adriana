@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cuenta Regresiva</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Georgia',serif;
+}
+
+body{
+
+min-height:100dvh;
+
+background:linear-gradient(135deg,#edf9ff,#a7dfff);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow-x:hidden;
+overflow-y:auto;
+
+padding:20px 15px;
+
+}
+
+
+/* Flores decorativas */
+
+.flor1{
+
+position:absolute;
+
+top:20px;
+
+left:20px;
+
+width:120px;
+
+opacity:.20;
+
+}
+
+.flor2{
+
+position:absolute;
+
+bottom:20px;
+
+right:20px;
+
+width:120px;
+
+opacity:.20;
+
+}
+
+
+/* Tarjeta */
+
+.card{
+
+width:100%;
+
+max-width:420px;
+
+background:white;
+
+border-radius:35px;
+
+padding:35px 25px;
+
+text-align:center;
+
+box-shadow:0 15px 35px rgba(0,120,200,.20);
+
+animation:entrada 1s;
+
+margin:20px 0;
+
+}
+
+@keyframes entrada{
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+h1{
+
+color:#0288d1;
+
+font-size:34px;
+
+margin-bottom:10px;
+
+}
+
+.linea{
+
+width:90px;
+
+height:3px;
+
+background:#8fd3ff;
+
+margin:20px auto;
+
+border-radius:30px;
+
+}
+
+.frase{
+
+color:#666;
+
+font-size:17px;
+
+line-height:1.7;
+
+margin-bottom:25px;
+
+}
+
+
+/* Contador */
+
+.contador{
+
+display:flex;
+
+justify-content:space-between;
+
+margin:30px 0;
+
+gap:10px;
+
+}
+
+.caja{
+
+flex:1;
+
+background:#f4fbff;
+
+border:2px solid #bce8ff;
+
+border-radius:18px;
+
+padding:15px 5px;
+
+}
+
+.numero{
+
+font-size:30px;
+
+font-weight:bold;
+
+color:#0288d1;
+
+}
+
+.texto{
+
+margin-top:5px;
+
+font-size:14px;
+
+color:#666;
+
+}
+
+.final{
+
+margin-top:25px;
+
+font-size:17px;
+
+color:#555;
+
+line-height:1.8;
+
+}
+
+
+/* Botones */
+
+.btn{
+
+display:block;
+
+margin-top:30px;
+
+padding:15px;
+
+border-radius:40px;
+
+background:#0288d1;
+
+color:white;
+
+text-decoration:none;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+background:#016ba9;
+
+transform:scale(1.03);
+
+}
+
+.volver{
+
+display:block;
+
+margin-top:18px;
+
+color:#0288d1;
+
+text-decoration:none;
+
+}
+@media (max-height:700px){
+
+    body{
+
+        align-items:flex-start;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="card">
+
+<h1>Te Esperamos</h1>
+
+<div class="linea"></div>
+
+<p class="frase">
+
+Cada segundo nos acerca al momento de compartir una noche llena de alegría, emociones y recuerdos inolvidables.
+
+</p>
+
+<div class="contador">
+
+<div class="caja">
+
+<div class="numero" id="dias">00</div>
+
+<div class="texto">Días</div>
+
+</div>
+
+<div class="caja">
+
+<div class="numero" id="horas">00</div>
+
+<div class="texto">Horas</div>
+
+</div>
+
+<div class="caja">
+
+<div class="numero" id="minutos">00</div>
+
+<div class="texto">Minutos</div>
+
+</div>
+
+<div class="caja">
+
+<div class="numero" id="segundos">00</div>
+
+<div class="texto">Segundos</div>
+
+</div>
+
+</div>
+
+<p class="final">
+Cada segundo nos acerca a un momento que quedará para siempre en nuestros corazones. <br>
+Será un honor contar con tu presencia.
+
+<br><br>
+
+Con cariño,
+
+<br>
+
+<strong>Adriana</strong>
+
+</p>
+
+<a href="index.html" class="btn">
+
+Revivir la invitación
+
+</a>
+
+
+</div>
+
+<script src="musica.js"></script>
+
+<script>
+
+const fechaEvento = new Date("August 1, 2026 21:00:00").getTime();
+
+setInterval(function(){
+
+const ahora = new Date().getTime();
+
+const diferencia = fechaEvento - ahora;
+
+document.getElementById("dias").innerHTML=Math.floor(diferencia/(1000*60*60*24));
+
+document.getElementById("horas").innerHTML=Math.floor((diferencia%(1000*60*60*24))/(1000*60*60));
+
+document.getElementById("minutos").innerHTML=Math.floor((diferencia%(1000*60*60))/(1000*60));
+
+document.getElementById("segundos").innerHTML=Math.floor((diferencia%(1000*60))/1000);
+
+},1000);
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<style>
+
+body{
+    margin:0;
+    background:transparent;
+}
+
+
+button{
+
+    position:fixed;
+
+    bottom:20px;
+
+    right:20px;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#0288d1;
+
+    color:white;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<audio id="musica" loop>
+
+    <source src="musica.mp3" type="audio/mp3">
+
+</audio>
+
+
+
+<button onclick="controlar()">
+🎵
+</button>
+
+
+
+<script>
+
+
+let audio=document.getElementById("musica");
+
+
+function controlar(){
+
+
+    if(audio.paused){
+
+        audio.play();
+
+        localStorage.setItem("musica","si");
+
+    }
+
+    else{
+
+        audio.pause();
+
+        localStorage.setItem("musica","no");
+
+    }
+
+
+}
+
+
+
+if(localStorage.getItem("musica")=="si"){
+
+    audio.play();
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

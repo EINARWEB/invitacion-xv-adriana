@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mis Recuerdos</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Georgia',serif;
+}
+
+body{
+
+    min-height:100dvh;
+
+    background:linear-gradient(135deg,#e0f7ff,#90caf9);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    padding:20px 15px;
+
+}
+
+
+/* Decoraciones */
+
+.decoracion{
+
+    position:fixed;
+
+    font-size:38px;
+
+    animation:flotar 5s ease-in-out infinite;
+
+}
+
+.d1{
+
+    top:8%;
+    left:8%;
+
+}
+
+.d2{
+
+    bottom:8%;
+    right:8%;
+
+}
+
+@keyframes flotar{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+
+
+/* Tarjeta */
+
+.tarjeta{
+
+    width:100%;
+
+    max-width:420px;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:30px 20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 35px rgba(0,120,200,.25);
+
+    animation:entrada 1s;
+
+    margin:20px 0;
+
+}
+
+
+@keyframes entrada{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+h1{
+
+    color:#0288d1;
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+
+.subtitulo{
+
+    color:#666;
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* Fotos */
+
+.foto{
+
+    width:100%;
+
+    margin-bottom:20px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    border:5px solid #b3e5fc;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+
+.foto img{
+
+    width:100%;
+
+    height:auto;
+
+    display:block;
+
+}
+
+
+
+.frase{
+
+    color:#555;
+
+    font-size:17px;
+
+    line-height:1.7;
+
+    margin:20px 0;
+
+    font-style:italic;
+
+}
+
+
+
+/* Botones */
+
+.btn{
+
+    display:block;
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:15px;
+
+    border-radius:30px;
+
+    background:#0288d1;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#01579b;
+
+    transform:scale(1.03);
+
+}
+
+
+.volver{
+
+    display:block;
+
+    margin-top:18px;
+
+    color:#0288d1;
+
+    text-decoration:none;
+
+}
+@media (max-height:700px){
+
+    body{
+
+        align-items:flex-start;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<div class="tarjeta">
+
+<h1>🩵 Mis Recuerdos </h1>
+
+<p class="subtitulo">
+Cada etapa de mi vida ha sido un hermoso regalo.
+</p>
+
+
+<div class="foto">
+
+<img src="img/foto1.jpeg" alt="Foto de la infancia">
+
+</div>
+
+
+<p class="frase">
+
+"Cada sonrisa, cada juego y cada recuerdo de mi infancia
+me han acompañado hasta llegar a este momento tan especial.
+Gracias por ser parte de mi historia."
+
+</p>
+
+
+<div class="foto">
+
+<img src="img/foto2.jpeg" alt="Foto de la infancia">
+
+</div>
+
+
+<a class="btn" href="pagina6.html">
+
+ Continuar
+
+</a>
+
+
+</div>
+
+<script src="musica.js"></script>
+
+</body>
+</html>
